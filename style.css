@@ -49,17 +49,11 @@ h2 {
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-bottom: 1rem;
 }
 
 .blue-text {
     color: var(--primary-color);
-    margin-bottom: 1rem;
-}
-
-.wifi-logo::before {
-    content: '📶';
-    font-size: 2rem;
-    margin-right: 0.5rem;
 }
 
 #qrcode {
